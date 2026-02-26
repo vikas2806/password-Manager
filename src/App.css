@@ -1,0 +1,21 @@
+
+
+body {
+    .bg-gradient {
+  position: absolute;               /* absolute */
+  top: 0;                           /* inset-0 */
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -10;                     /* -z-10 */
+  height: 100%;                     /* h-full */
+  width: 100%;                      /* w-full */
+  background-color: white;          /* bg-white */
+  background: radial-gradient(
+    125% 125% at 50% 10%, 
+    #ffffff 40%, 
+    #6633ee 100%
+  );                                /* custom Tailwind bracket style */
+}
+
+}
