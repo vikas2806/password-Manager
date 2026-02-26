@@ -17,7 +17,6 @@ const Manger = () => {
       setPasswordArray(JSON.parse(passwords))
     }
     else {
-
     }
   }, [])
 
